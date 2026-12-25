@@ -19,6 +19,26 @@ SCENT is an $83 open-hardware electronic nose. Three MQ-series metal oxide semic
 
 The chamber STL and the Fritzing wiring sketch are in [`hardware/`](hardware/).
 
+---
+
+## How we built it
+
+We went from a handheld concept to a finished device between July 2025 and January 2026, changing the enclosure many times along the way.
+
+![SCENT versions, from the first handheld concept to the finished device](hardware/build/versions.jpg)
+
+| 1. Plan | 2. Parts | 3. Sensors in |
+|:---:|:---:|:---:|
+| ![Notebook flow chart of the circuit](hardware/build/1-notebook-plan.jpg) | ![Printed frame next to the unopened sensors](hardware/build/2-frame-and-parts.jpg) | ![Installing a sensor in the frame](hardware/build/3-installing-sensors.jpg) |
+| **4. Wiring** | **5. First readings** | **6. Finished** |
+| ![ADS1115 on a breadboard](hardware/build/4-wiring.jpg) | ![Device running with live readings on screen](hardware/build/5-first-readings.jpg) | ![Finished device](hardware/build/6-finished.jpg) |
+
+Tharun Nambi and Nikhil Bhimireddy designed, printed, wired and programmed SCENT together. The final enclosure is [`hardware/SCENT_chamber_final.stl`](hardware/SCENT_chamber_final.stl).
+
+---
+
+## Results
+
 Three results. Every figure below is the **mean ± SD across ten random seeds**,
 each seed shared by the fold splitter and the forest, with the observed range in
 brackets. Earlier versions of this README quoted a single seed's across-fold
@@ -54,22 +74,6 @@ the reduced model at least as accurate at **8 of 10** seeds in both cases, while
 dropping MQ-3 costs 10.89 ± 2.39 and 8.22 ± 2.17. The held-out preparation is 90
 trials, so the intervals are wide; this constrains the direction of the MQ-9
 result, not its magnitude.
-
----
-
-## How we built it
-
-We went from a handheld concept to a finished device between July 2025 and January 2026, changing the enclosure many times along the way.
-
-![SCENT versions, from the first handheld concept to the finished device](hardware/build/versions.jpg)
-
-| 1. Plan | 2. Parts | 3. Sensors in |
-|:---:|:---:|:---:|
-| ![Notebook flow chart of the circuit](hardware/build/1-notebook-plan.jpg) | ![Printed frame next to the unopened sensors](hardware/build/2-frame-and-parts.jpg) | ![Installing a sensor in the frame](hardware/build/3-installing-sensors.jpg) |
-| **4. Wiring** | **5. First readings** | **6. Finished** |
-| ![ADS1115 on a breadboard](hardware/build/4-wiring.jpg) | ![Device running with live readings on screen](hardware/build/5-first-readings.jpg) | ![Finished device](hardware/build/6-finished.jpg) |
-
-Tharun Nambi and Nikhil Bhimireddy designed, printed, wired and programmed SCENT together. The final enclosure is [`hardware/SCENT_chamber_final.stl`](hardware/SCENT_chamber_final.stl).
 
 ---
 
