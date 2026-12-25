@@ -3,7 +3,7 @@
 Low-cost embedded electronic nose for volatile organic compound (VOC) headspace classification.
 
 <p align="center">
-  <img src="hardware/scent-device.jpg" alt="SCENT device: assembled electronic nose, enclosure design iterations, and test setup" width="800">
+  <img src="hardware/scent-device.jpg" alt="SCENT device: finished build, enclosure design iterations, sensor installation, wiring, and first readings" width="800">
 </p>
 
 Data, acquisition code, and analysis code supporting:
