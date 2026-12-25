@@ -57,6 +57,22 @@ result, not its magnitude.
 
 ---
 
+## How we built it
+
+We went from a handheld concept to a finished device between July 2025 and January 2026, changing the enclosure many times along the way.
+
+![SCENT versions, from the first handheld concept to the finished device](hardware/build/versions.jpg)
+
+| 1. Plan | 2. Parts | 3. Sensors in |
+|:---:|:---:|:---:|
+| ![Notebook flow chart of the circuit](hardware/build/1-notebook-plan.jpg) | ![Printed frame next to the unopened sensors](hardware/build/2-frame-and-parts.jpg) | ![Installing a sensor in the frame](hardware/build/3-installing-sensors.jpg) |
+| **4. Wiring** | **5. First readings** | **6. Finished** |
+| ![ADS1115 on a breadboard](hardware/build/4-wiring.jpg) | ![Device running with live readings on screen](hardware/build/5-first-readings.jpg) | ![Finished device](hardware/build/6-finished.jpg) |
+
+Tharun Nambi and Nikhil Bhimireddy designed, printed, wired and programmed SCENT together. The final enclosure is [`hardware/SCENT_chamber_final.stl`](hardware/SCENT_chamber_final.stl).
+
+---
+
 ## Repository contents
 
 ```
@@ -64,7 +80,7 @@ SCENT/
 ├── data/                  # 18 per-analyte CSVs = 450-trial primary acquisition;
 │                        # New_Protocol_Dataset.csv = 245-trial ablation acquisition
 │                        # (file-by-file breakdown under "Data" below)
-├── hardware/              # chamber STL, Fritzing wiring sketch, part list
+├── hardware/              # chamber STLs, Fritzing wiring sketch, part list, build photos
 ├── analysis/
 │   ├── seed_sweep.py      # ten-seed sweep over the four feature sets
 │   ├── loso.py            # leave-one-sensor-out and single-channel ablation
@@ -73,7 +89,8 @@ SCENT/
 ├── results/               # JSON output of each script above, plus the per-seed CSV
 ├── acquisition.py         # runs one trial on the Raspberry Pi
 ├── scent_analysis.py      # single-seed results and Figures 3–6
-├── Requirements.txt
+├── Requirements.txt         # analysis libraries
+├── Requirements-device.txt  # sensor libraries, Raspberry Pi only
 ├── LICENSE                # MIT — code
 ├── LICENSE-DATA           # CC BY 4.0 — data
 └── README.md
@@ -94,8 +111,11 @@ SCENT/
 | purge | 120 s | active exhaust, sensors returning to baseline |
 
 ```bash
+pip install -r Requirements-device.txt   # on the Raspberry Pi
 python3 acquisition.py --trial 1 --scent ethanol --outdir data
 ```
+
+The fan is not controlled by this script. It runs on its own circuit, switched by hand with the push button.
 
 All channels are sampled at **1 Hz** and each phase is reduced to the **arithmetic mean** of its samples, so one trial yields one value per channel per phase and the script writes one record per trial.
 

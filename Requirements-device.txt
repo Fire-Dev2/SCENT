@@ -1,0 +1,5 @@
+# Raspberry Pi only: libraries used by acquisition.py
+adafruit-blinka
+adafruit-circuitpython-ads1x15<3   # 3.x moved the pin names acquisition.py uses
+adafruit-circuitpython-bme680
+adafruit-circuitpython-ccs811

@@ -9,7 +9,7 @@ MQ-135 breakout,1,AliExpress,1.50,1.50,"air quality, NH3"
 BME680 breakout (generic),1,AliExpress,6.50,6.50,"temperature, relative humidity"
 CCS811 breakout (generic),1,AliExpress,5.00,5.00,"eCO2, TVOC; logged, excluded from analysis"
 "Fan, 2-pin",1,AliExpress,1.20,1.20,active purge exhaust
-Momentary push button,1,AliExpress,0.25,0.25,trial start
+Momentary push button,1,AliExpress,0.25,0.25,fan switch; wired in the fan circuit
 Breadboard and jumper wires,1,AliExpress,2.50,2.50,
 "PETG filament, 750 g",1,"AliExpress, $11/kg",8.25,8.25,chamber print; $0.011/g
 TOTAL,,,,83.00,

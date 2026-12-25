@@ -4,7 +4,9 @@ Design files for the SCENT chamber and sensor wiring.
 
 | File | What it is |
 |---|---|
-| `SCENT_chamber.stl` | Sensor chamber, binary STL, 21,512 triangles |
+| `SCENT_chamber_final.stl` | Final chamber, 162.0 × 87.7 × 249.0 mm, 20,848 triangles |
+| `SCENT_chamber.stl` | Earlier chamber version, binary STL, 21,512 triangles |
+| `build/` | Build photos and the version history graphic |
 | `SCENT_wiring.fzz` | Fritzing sketch — the full wiring, editable source |
 | `SCENT_wiring_breadboard.png` | Breadboard view exported from that sketch |
 
@@ -33,7 +35,7 @@ equivalents, as `BOM.csv` records:
 | BME680 breakout | in-chamber temperature and relative humidity |
 | CCS811 breakout | eCO2 and TVOC — logged, excluded from every analysis |
 | 2-pin fan | active purge exhaust |
-| Momentary push button | trial start |
+| Momentary push button | switches the fan by completing its circuit; no code involved |
 
 Wire colours in the breadboard view:
 
